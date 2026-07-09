@@ -1,10 +1,10 @@
 import React, { useState, useRef } from "react";
 import { motion, useMotionValue, useSpring } from "framer-motion";
 import { useNavigate, useLocation } from "react-router-dom";
-import heroImage from "@/assets/about/629c0c80-4b25-4f55-8947-79a375cb16ec.jpg";
+import heroImage from "@/assets/About/629c0c80-4b25-4f55-8947-79a375cb16ec.jpg";
 import homeimage from "@/assets/home/home-main.png";
 import studioImage from "@/assets/studio/studio-main.png";
-import aboutImage from "@/assets/about/629c0c80-4b25-4f55-8947-79a375cb16ec.jpg";
+import aboutImage from "@/assets/About/629c0c80-4b25-4f55-8947-79a375cb16ec.jpg";
 
 // Cafe images (located in src/Cafe)
 import cafeMain from "@/Cafe/Main Picture.png";
