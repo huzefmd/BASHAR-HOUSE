@@ -129,12 +129,27 @@ const Gallery = () => {
             <p className="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto mb-8">
               Where Local Artistry Meets Community
             </p>
+
+            <Button size="lg" className="bg-white text-charcoal hover:bg-white/90 px-8 py-4 text-lg">
+              Explore Our Gallery 
+            </Button>
           </ScrollReveal>
         </div>
       </ParallaxSection>
 
       {/* What Makes Us An Art Gallery Section */}
       <ParallaxSection className="py-32 px-6" speed={0.3}>
+        <div className="max-w-7xl mx-auto mb-10">
+          <div className="flex justify-center">
+            <Button
+              variant="outline"
+              className="border-gold/60 text-gold hover:bg-gold hover:text-charcoal"
+              onClick={() => (window.location.href = "/gallery")}
+            >
+              Explore Our Gallery
+            </Button>
+          </div>
+        </div>
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-20 items-center">
             <ScrollReveal direction="left" delay={0.2}>
@@ -423,7 +438,7 @@ const Gallery = () => {
               <div className="space-y-4 text-lg">
                 <div className="flex items-center justify-center gap-4">
                   <Mail className="h-5 w-5 text-gold" />
-                  <span className="text-cream/85">Email: houzofbashar@demo.com</span>
+                  <span className="text-cream/85">Email: bashararthouz@gmail.com</span>
                 </div>
                 <div className="flex items-center justify-center gap-4">
                   <Phone className="h-5 w-5 text-gold" />

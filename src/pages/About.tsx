@@ -5,24 +5,24 @@ import { Card } from "@/components/ui/card";
 import AnimatedText from "@/components/AnimatedText";
 import ScrollReveal from "@/components/ScrollReveal";
 import ParallaxSection from "@/components/ParallaxSection";
-import heroImage from "@/assets/about/about-hero.jpg";
-import bodyImage1 from "@/assets/about/about1.jpg"
-import bodyImage2 from "@/assets/about/about2.jpg"
-import bodyImage3 from "@/assets/about/about3.png"
+import heroImage from "@/assets/about/629c0c80-4b25-4f55-8947-79a375cb16ec.jpg";
+import bodyImage1 from "@/assets/About/629c0c80-4b25-4f55-8947-79a375cb16ec.jpg";
+import bodyImage2 from "@/assets/About/758ae825-8184-4f57-bd1e-06432eebfb8f.jpg";
+import bodyImage3 from "@/assets/About/Main picture.jpg";
 
-import bookCollection from "@/assets/books.png"
+import bookCollection from "@/assets/books.png";
 import ParallaxSlideshow from "@/components/ParallaxSlideshow";
 
-import LiterattureHeroImage from "@/assets/literature/Hero Image.png"
-import lit1 from "@/assets/literature/Bookstore 1.png"
-import lit2 from "@/assets/literature/Bookstore 2.png"
-import lit3 from "@/assets/literature/Bookstore 3.png"
-import lit4 from "@/assets/literature/Cozy Reading Nook 1.1.png"
-import lit5 from "@/assets/literature/Cozy Reading Nook 1.2.png"
-import lit6 from "@/assets/literature/Cozy Reading Nook 1.png"
-import lit7 from "@/assets/literature/Reading Nook 1.png"
-import lit8 from "@/assets/literature/Cozy Reading Nook 1.1.png"
-import lit9 from "@/assets/literature/Cozy Reading Nook 1.2.png"
+import LiterattureHeroImage from "@/assets/literature/Hero Image.png";
+import lit1 from "@/assets/literature/Bookstore 1.png";
+import lit2 from "@/assets/literature/Bookstore 2.png";
+import lit3 from "@/assets/literature/Bookstore 3.png";
+import lit4 from "@/assets/literature/Cozy Reading Nook 1.1.png";
+import lit5 from "@/assets/literature/Cozy Reading Nook 1.2.png";
+import lit6 from "@/assets/literature/Cozy Reading Nook 1.png";
+import lit7 from "@/assets/literature/Reading Nook 1.png";
+import lit8 from "@/assets/literature/Cozy Reading Nook 1.1.png";
+import lit9 from "@/assets/literature/Cozy Reading Nook 1.2.png";
 
 const About = () => {
   const containerRef = useRef(null);
@@ -35,7 +35,10 @@ const About = () => {
   const heroScale = useTransform(scrollYProgress, [0, 0.5], [1, 1.2]);
   const heroOpacity = useTransform(scrollYProgress, [0, 0.5], [1, 0.3]);
   return (
-    <div ref={containerRef} className="min-h-screen bg-background overflow-hidden">
+    <div
+      ref={containerRef}
+      className="min-h-screen bg-background overflow-hidden"
+    >
       {/* Hero Section (Borrowed from Cafe styling) */}
       {/* Hero Section */}
       <ParallaxSection
@@ -70,10 +73,14 @@ const About = () => {
           </ScrollReveal>
           <ScrollReveal direction="up" delay={0.4}>
             <p className="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto mb-8">
-              The Artist's playground</p>
+              The Artist's playground
+            </p>
           </ScrollReveal>
           <ScrollReveal direction="up" delay={0.6}>
-            <Button size="lg" className="bg-white text-charcoal hover:bg-white/90 px-8 py-4 text-lg">
+            <Button
+              size="lg"
+              className="bg-white text-charcoal hover:bg-white/90 px-8 py-4 text-lg"
+            >
               Explore Our Roots
             </Button>
           </ScrollReveal>
@@ -105,25 +112,35 @@ const About = () => {
               <div className="space-y-6 text-lg text-cream/85 leading-relaxed font-light max-w-3xl mx-auto">
                 <ScrollReveal delay={1.2}>
                   <p>
-                    Bashar Art Houz "The Artist's Playground" is an innovative space where you can escape, explore
-                    and unleash your creativity. Whether you're an artist, writer, entrepreneur, or simply someone
-                    looking for a dose of inspiration, this new Houz is designed to nurture your imagination and
-                    spark new ideas.
+                    Bashar Art Houz "The Artist's Playground" is an innovative
+                    space where you can escape, explore and unleash your
+                    creativity. Whether you're an artist, writer, entrepreneur,
+                    or simply someone looking for a dose of inspiration, this
+                    new Houz is designed to nurture your imagination and spark
+                    new ideas.
                   </p>
                 </ScrollReveal>
 
                 <ScrollReveal delay={1.4}>
                   <p>
-                    We're thrilled to introduce ourselves as a unique space that combines a cafe with a workspace –
-                    studio and gallery catering to all art forms.
+                    We're thrilled to introduce ourselves as a unique space that
+                    combines a cafe with a workspace – studio and gallery
+                    catering to all art forms.
                   </p>
                 </ScrollReveal>
 
                 <ScrollReveal delay={1.6}>
                   <p>
-                    Bashar Art Houz can be defined as a workspace for everyone with or without an art background who have an intense passion for learning art literature and have an admiration for different forms of art. It is about exploring art together and sharing our experiences with other artworks.{" "}
-                    <span className="text-gold italic">
-                      THIS IS WHY BASHAR ART HOUZ IS INCLUSIVE – "Everyone with or without a background in art is welcome."
+                    Bashar Art Houz can be defined as a workspace for everyone
+                    with or without an art background who have an intense
+                    passion for learning art literature and have an admiration
+                    for different forms of art. It is about exploring art
+                    together and sharing our experiences with other artworks.
+                    <br />
+
+                    <span className="text-gold italic block mt-10 text-xl">
+                      THIS IS WHY BASHAR ART HOUZ IS INCLUSIVE – "Everyone with
+                      or without a background in art is welcome."
                     </span>
                   </p>
                 </ScrollReveal>
@@ -135,11 +152,7 @@ const About = () => {
 
       {/* Image Section */}
       <ParallaxSlideshow
-        images={[
-          bodyImage1,
-          bodyImage2,
-          bodyImage3
-        ]}
+        images={[bodyImage1, bodyImage2, bodyImage3]}
         height="500px"
       />
       {/* Philosophy Cards */}
@@ -159,26 +172,28 @@ const About = () => {
                 title: "ART STUDIO",
                 description: "A workspace - studio for artists to create",
                 icon: "🎨",
-                delay: 0.1
+                delay: 0.1,
               },
               {
                 title: "ART CAFE",
-                description: "A casual environment blending food, drinks, and art experiences",
+                description:
+                  "A casual environment blending food, drinks, and art experiences",
                 icon: "☕",
-                delay: 0.2
+                delay: 0.2,
               },
               {
                 title: "ART GALLERY",
-                description: "A curated space for displaying and making art and work available to the public",
+                description:
+                  "A curated space for displaying and making art and work available to the public",
                 icon: "🖼️",
-                delay: 0.3
-              }
+                delay: 0.3,
+              },
             ].map((item, index) => (
               <ScrollReveal key={index} delay={item.delay} direction="up">
                 <motion.div
                   whileHover={{
                     y: -10,
-                    transition: { duration: 0.3 }
+                    transition: { duration: 0.3 },
                   }}
                 >
                   <Card className="bg-card/80 backdrop-blur-sm border-border/50 p-10 hover:border-gold/50 transition-all duration-700 group h-full">
@@ -186,7 +201,7 @@ const About = () => {
                       className="text-5xl mb-6"
                       whileHover={{
                         rotate: [0, -10, 10, 0],
-                        scale: [1, 1.2, 1]
+                        scale: [1, 1.2, 1],
                       }}
                       transition={{ duration: 0.6 }}
                     >
@@ -210,7 +225,52 @@ const About = () => {
             ))}
           </div>
         </div>
-      </section >
+      </section>
+
+      <div className="mt-[-60px] max-w-7xl mx-auto px-4">
+        <div className="flex flex-col gap-8 max-w-4xl mx-auto ">
+          {/* Vision Card */}
+          <div className="bg-white/5 backdrop-blur-sm border border-gold/20 rounded-2xl p-8 text-center hover:border-gold/50 transition-all duration-300 hover:-translate-y-2">
+            <AnimatedText
+              text="Our Vision"
+              className="text-3xl font-serif font-bold text-gold mb-4"
+              delay={0.3}
+            />
+            <p className="text-cream/85 font-light leading-relaxed">
+              To build a creative community where art, learning, and imagination
+              empower people to grow, connect, and inspire positive change.
+            </p>
+          </div>
+
+          {/* Mission Card */}
+          <div className="bg-white/5 backdrop-blur-sm border border-gold/20 rounded-2xl p-8 text-center hover:border-gold/50 transition-all duration-300 hover:-translate-y-2">
+            <AnimatedText
+              text="Our Mission"
+              className="text-3xl font-serif font-bold text-gold mb-4"
+              delay={0.5}
+            />
+            <p className="text-cream/85 font-light leading-relaxed">
+              To provide an inclusive space where everyone can explore art,
+              literature, and creativity, learn together, share ideas, and
+              express themselves without boundaries.
+            </p>
+          </div>
+
+          {/* Belief Card */}
+          <div className="bg-white/5 backdrop-blur-sm border border-gold/20 rounded-2xl p-8 text-center hover:border-gold/50 transition-all duration-300 hover:-translate-y-2">
+            <AnimatedText
+              text="Our Belief"
+              className="text-3xl font-serif font-bold text-gold mb-4"
+              delay={0.7}
+            />
+            <p className="text-cream/85 font-light leading-relaxed">
+              We believe creativity belongs to everyone. Through art, learning,
+              and collaboration, we inspire individuals to express themselves,
+              connect with others, and create a positive impact.
+            </p>
+          </div>
+        </div>
+      </div>
       {/* Mission Section */}
       {/* < section className="py-32 px-6 bg-gradient-to-b from-warm-grey/20 to-background" >
         <div className="max-w-6xl mx-auto text-center">
@@ -260,7 +320,7 @@ const About = () => {
       </section >  */}
 
       {/* Founder Section */}
-      < ParallaxSection className="py-32 px-6" speed={0.4} >
+      <ParallaxSection className="py-32 px-6" speed={0.4}>
         <div className="max-w-4xl mx-auto">
           <ScrollReveal direction="up">
             <div>
@@ -278,44 +338,97 @@ const About = () => {
 
               <div className="space-y-8 text-lg text-cream/85 leading-relaxed font-light">
                 <ScrollReveal delay={1.2}>
+                  <div className="relative max-w-3xl mx-auto px-8 py-6">
+                    {/* Opening quote */}
+                    <span className="absolute top-0 left-0 text-6xl md:text-7xl text-amber-200 font-serif leading-none">
+                      “
+                    </span>
+
+                    <p className="text-lg md:text-2xl italic text-gold leading-relaxed text-center px-8">
+                      Education taught me to understand the world.
+                      <br />
+                      Art taught me to imagine a better one.
+                    </p>
+
+                    {/* Closing quote */}
+                    <span className="absolute bottom-0 right-0 text-6xl md:text-7xl text-amber-200 font-serif leading-none">
+                      ”
+                    </span>
+                  </div>
+
                   <p>
-                    I'm Shifa Sultana, the founder of Bashar Art Houz. Over the years, I have dedicated myself to honing a
-                    diverse set of passions—blending the roles of an artist, athlete, and altruist. These experiences
-                    have shaped who I am and inspired the creation of this space.
+                    I’m Shifa Sultana the founder of Bashar Art Houz. My journey
+                    has always been guided by two passions—education and
+                    creativity. My academic journey taught me that learning is a
+                    lifelong pursuit. As an educator, I have had the privilege
+                    of helping people discover knowledge, confidence, and
+                    purpose.
                   </p>
                 </ScrollReveal>
 
                 <ScrollReveal delay={1.4}>
                   <p>
-                    As an artist, I value creativity, expression, and the beauty of ideas. My athletic background has
-                    taught me discipline, resilience, and a commitment to continuous growth. And as an altruist, I
-                    believe in giving back, fostering community, and making a positive impact on those around me.
+                    At the same time, my heart has always belonged to the arts.
+                    I have explored and practiced many forms of artistic
+                    expression, discovering that art is much more than talent—it
+                    is a universal language that connects people, cultures, and
+                    ideas. Creativity has the power to heal, inspire, challenge
+                    perspectives, and bring communities together.
                   </p>
                   &nbsp;
                 </ScrollReveal>
                 <ScrollReveal delay={1.4}>
-                  By combining the transformative power of art with the benefits of
-                  athleticism and altruism, this concept not only enriches lives but also fosters a culture of
-                  creativity, well-being, community connection and over all human welfare.
-                  Bashar Art Houz with being an artistic Houz also focuses on the concept of Athleticism and
-                  Altruism. An innovative space that harmoniously blends creativity, athleticism, and altruism.
-                  Our Art Café, Art Studio, and Art Gallery serve as a vibrant hub for artists, athletes, and the
-                  community, promoting artistic vision, physical well-being, and social good. This unique concept
-                  aims to inspire individuals to express themselves artistically while also fostering a healthy
-                  lifestyle and a commitment to social causes.
-                  <span className="text-gold italic">
-                    Humanitarian commitment is fulfilled through our Qurat-Al-Ain Shifa Sultana foundation an initiative
-                    yet again by Shifa Sultana which simply stands on the fundamental principle of “The Art of giving.”
-                  </span>
+                  As an educator and artist, I value creativity, expression, and
+                  the beauty of ideas. My background has taught me discipline,
+                  resilience, and a commitment to continuous growth. I believe
+                  in giving back, fostering community, and making a positive
+                  impact on those around me. My desire to educate, my love for
+                  the arts, and my belief in giving back to society inspired the
+                  creation of Bashar Art Houz. Bashar Art Houz was founded with
+                  the belief that creativity should never be limited by
+                  background, profession, age, or experience. It is a home for
+                  artists, writers, educators, entrepreneurs, students,
+                  professionals, and dreamers—a place where ideas are shared,
+                  skills are nurtured, and every individual is encouraged to
+                  explore their creative potential.
+                  <p m-top-20>
+                    As someone who believes deeply in serving others, I see
+                    creativity as a powerful tool for positive change. When we
+                    learn together, create together, and inspire one another, we
+                    build stronger individuals and stronger communities. Every
+                    artwork, every conversation, every book, every workshop, and
+                    every collaboration becomes an opportunity to grow—not only
+                    as creators but also as compassionate human beings. My
+                    vision is for Bashar Art Houz to become more than a creative
+                    workspace. I hope it grows into a community where learning
+                    never stops, imagination knows no limits, and people from
+                    every walk of life come together to celebrate the beauty of
+                    art, literature, culture, and human connection.
+                  </p>
+                  <div className="text-left w-full mt-40 text-xl text-gold">
+                    Whether you come here to paint, write, learn, teach,
+                    collaborate, or simply find inspiration, know that you
+                    belong.
+                  </div>
+                  <div className="text-left text-gold mt-5 text-2xl ">
+                    Welcome to Bashar Art Houz.
+                  </div>
+                  <div className="text-center w-full mt-40">
+                    <span className="text-gold italic inline-block text-2xl">
+                      Qurat-Al-Ain Bashar Foundation yet again by Shifa Sultana
+                      which simply stands on the fundamental principle of “The
+                      Art of giving.”
+                    </span>
+                  </div>
                 </ScrollReveal>
               </div>
             </div>
           </ScrollReveal>
         </div>
-      </ParallaxSection >
+      </ParallaxSection>
 
       {/* Book Collection */}
-      < ParallaxSection className="py-32 px-6" speed={0.3} >
+      <ParallaxSection className="py-32 px-6" speed={0.3}>
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-20 items-center">
             <ScrollReveal direction="left">
@@ -333,42 +446,51 @@ const About = () => {
                 />
 
                 <div className="space-y-8 text-lg text-cream/85 leading-relaxed font-light">
-
                   <ScrollReveal delay={1.4}>
                     <p>
-                      Bibliophile’s Haven is a thoughtfully designed corner of the Art Houz, dedicated entirely to book
-                      lovers and curious minds. This cozy literary nook blends the Art Houz creative atmosphere with
-                      the timeless charm of books, offering guests a sanctuary where words, stories, and ideas come
-                      alive.
+                      Bibliophile’s Haven is a thoughtfully designed corner of
+                      the Art Houz, dedicated entirely to book lovers and
+                      curious minds. This cozy literary nook blends the Art Houz
+                      creative atmosphere with the timeless charm of books,
+                      offering guests a sanctuary where words, stories, and
+                      ideas come alive.
                     </p>
                   </ScrollReveal>
                   <ScrollReveal delay={1.4}>
                     <p>
-                      Here, shelves are filled with a curated collection of novels, poetry, short stories, and journals —
-                      inviting visitors to pick up a book while sipping their favorite brew. Comfortable seating, soft
-                      lighting, and a tranquil ambiance encourage slow reading, quiet reflection, or even shared
-                      discussions about literature.
-                    </p>
-                  </ScrollReveal>
-
-                  <ScrollReveal delay={1.4}>
-                    <p>
-                      More than just a reading space, Bibliophile’s Haven is an experience: a place where coffee
-                      meets chapters, where writers find inspiration, and where readers escape into new worlds.
-                      Whether guests want to lose themselves in a story, jot down thoughts in a journal, or simply
-                      enjoy the calming presence of books, this haven is designed to nurture imagination and spark
-                      creativity.
+                      Here, shelves are filled with a curated collection of
+                      novels, poetry, short stories, and journals — inviting
+                      visitors to pick up a book while sipping their favorite
+                      brew. Comfortable seating, soft lighting, and a tranquil
+                      ambiance encourage slow reading, quiet reflection, or even
+                      shared discussions about literature.
                     </p>
                   </ScrollReveal>
 
                   <ScrollReveal delay={1.4}>
                     <p>
-                      At Bashar Art Houz, we have a diverse selection of books, spanning various genres and subjects.
-                      Our collection is meticulously curated to include both popular titles and hidden gems, ensuring
-                      there's something for every reader. From fiction to non-fiction, classics to contemporary works,
-                      we prioritize inclusivity and aim to represent diverse voices and perspectives.
-                      Additionally, we have sections dedicated to different languages this not only caters to
-                      multilingual individuals but also fosters a multicultural and inclusive atmosphere.
+                      More than just a reading space, Bibliophile’s Haven is an
+                      experience: a place where coffee meets chapters, where
+                      writers find inspiration, and where readers escape into
+                      new worlds. Whether guests want to lose themselves in a
+                      story, jot down thoughts in a journal, or simply enjoy the
+                      calming presence of books, this haven is designed to
+                      nurture imagination and spark creativity.
+                    </p>
+                  </ScrollReveal>
+
+                  <ScrollReveal delay={1.4}>
+                    <p>
+                      At Bashar Art Houz, we have a diverse selection of books,
+                      spanning various genres and subjects. Our collection is
+                      meticulously curated to include both popular titles and
+                      hidden gems, ensuring there's something for every reader.
+                      From fiction to non-fiction, classics to contemporary
+                      works, we prioritize inclusivity and aim to represent
+                      diverse voices and perspectives. Additionally, we have
+                      sections dedicated to different languages this not only
+                      caters to multilingual individuals but also fosters a
+                      multicultural and inclusive atmosphere.
                     </p>
                   </ScrollReveal>
                   {/* <ScrollReveal delay={1.4}>
@@ -414,19 +536,9 @@ const About = () => {
             </ScrollReveal>
           </div>
         </div>
-      </ParallaxSection >
+      </ParallaxSection>
       <ParallaxSlideshow
-        images={[
-          lit1,
-          lit2,
-          lit3,
-          lit4,
-          lit5,
-          lit6,
-          lit7,
-          lit8,
-          lit9
-        ]}
+        images={[lit1, lit2, lit3, lit4, lit5, lit6, lit7, lit8, lit9]}
         height="500px"
       />
 
@@ -482,7 +594,7 @@ const About = () => {
       </section > */}
 
       {/* Call to Action */}
-      < section className="py-32 px-6" >
+      <section className="py-32 px-6">
         <div className="max-w-6xl mx-auto text-center">
           <ScrollReveal>
             <AnimatedText
@@ -495,7 +607,8 @@ const About = () => {
 
           <ScrollReveal delay={0.8}>
             <p className="text-2xl text-cream/85 mb-16 max-w-4xl mx-auto font-light leading-relaxed">
-              Become part of a space where creativity, athleticism, and altruism converge to inspire and transform lives.
+              Become part of a space where creativity, athleticism, and altruism
+              converge to inspire and transform lives.
             </p>
           </ScrollReveal>
 
@@ -528,8 +641,8 @@ const About = () => {
             </div>
           </ScrollReveal>
         </div>
-      </section >
-    </div >
+      </section>
+    </div>
   );
 };
 

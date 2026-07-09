@@ -2,8 +2,11 @@ import React from "react";
 import heroBackground from "@/assets/home/home-main.png";
 import logoImage from "@/assets/logo-cropped.png";
 import { motion } from "framer-motion";
-import { FaInstagram, FaFacebookF, FaTwitter } from "react-icons/fa";
+import { FaInstagram, FaFacebookF } from "react-icons/fa";
+import { FaLinkedinIn, FaWhatsapp, FaYoutube, FaXTwitter } from "react-icons/fa6";
+
 import AnimatedText from "@/components/AnimatedText"; // your existing AnimatedText
+
 
 interface HeroSectionProps {
   onMenuClick: () => void; // we pass this down from AppLayout/Header
@@ -53,13 +56,28 @@ const HeroSection: React.FC<HeroSectionProps> = ({ onMenuClick }) => {
         {/* Social Icons (animated like text) */}
         <div className="flex space-x-6 text-white text-xl">
           {[
-            { Icon: FaInstagram, href: "http://instagram.com/shammaskavi/" },
-            { Icon: FaFacebookF, href: "https://www.linkedin.com/company/zawr-industries/posts/?feedView=all" },
-            { Icon: FaTwitter, href: "http://twitter.com/shammaskavi/" },
+            {
+              Icon: FaInstagram,
+              href: "https://www.instagram.com/bashararthouz?utm_source=qr&igsh=enVyMzZ0Y250aG40",
+            },
+          
+            {
+              // WhatsApp wa.me for direct link
+              Icon: FaWhatsapp,
+              href: "https://wa.me/918147844020",
+            },
+            {
+              Icon: FaXTwitter,
+              href: "#",
+            },
+        
+            {
+              Icon: FaLinkedinIn,
+              href: "#",
+            },
           ].map(({ Icon, href }, idx) => (
-            <a key={idx} href={href} target="_blank" rel="noopener noreferrer">
+            <a key={idx} href={href} target="_blank" rel="noopener noreferrer" aria-label="Social link">
               <Icon className="hover:text-gold transition-colors duration-300" />
-
             </a>
           ))}
         </div>

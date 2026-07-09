@@ -1,17 +1,17 @@
 import React, { useState, useRef } from "react";
 import { motion, useMotionValue, useSpring } from "framer-motion";
 import { useNavigate, useLocation } from "react-router-dom";
-import heroImage from "@/assets/about/about-hero.jpg";
+import heroImage from "@/assets/about/629c0c80-4b25-4f55-8947-79a375cb16ec.jpg";
 import homeimage from "@/assets/home/home-main.png";
-import studioImage from "@/assets/studio/studio-main.png"
-import aboutImage from "@/assets/about/about-hero.jpg"
-import cafeImage from "@/assets/cafe/hero image-2.png"
-import galleryImage from "@/assets/gallery/Hero Image-3.png";
-//contact
+import studioImage from "@/assets/studio/studio-main.png";
+import aboutImage from "@/assets/about/629c0c80-4b25-4f55-8947-79a375cb16ec.jpg";
 
-
+// Cafe images (located in src/Cafe)
+import cafeMain from "@/Cafe/Main Picture.png";
+import cafeArt1 from "@/Cafe/Art cafe 1.png";
 
 interface NavigationItem {
+
   id: string;
   number: string;
   title: string;
@@ -62,14 +62,14 @@ const HorizontalNavigation: React.FC<HorizontalNavigationProps> = ({
       id: "004",
       number: "004",
       title: "CAFE",
-      image: cafeImage,
+      image: cafeMain,
       href: "/cafe",
     },
     {
       id: "005",
       number: "005",
       title: "GALLERY",
-      image: galleryImage,
+      image: cafeArt1,
       href: "/gallery",
     },
     {

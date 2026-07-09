@@ -4,7 +4,24 @@ import ParallaxSection from "@/components/ParallaxSection";
 import AnimatedText from "@/components/AnimatedText";
 import { Button } from "@/components/ui/button";
 import { Coffee, Leaf, Heart, Users, Utensils, Recycle, Lightbulb, HandHeart } from "lucide-react";
-import cafeImage from "@/assets/cafe/hero image-2.png"
+
+
+// Cafe images (located in src/Cafe)
+import mainPicture from "@/Cafe/Main Picture.png";
+import art1 from "@/Cafe/Art cafe 1.png";
+import art2 from "@/Cafe/Art cafe 2.png";
+import art3 from "@/Cafe/Art cafe 3.png";
+import art4 from "@/Cafe/Art cafe 4.png";
+import art5 from "@/Cafe/Art cafe 5.jpg";
+import art6 from "@/Cafe/Art cafe 6.jpg";
+import art7 from "@/Cafe/Art cafe 7.jpg";
+import cozy1 from "@/Cafe/Cozy meet up section 1.png";
+import cozy2 from "@/Cafe/Cozy meet up section 2.png";
+import kitchen1 from "@/Cafe/Kitchen 1.png";
+import kitchen2 from "@/Cafe/Kitchen 2.jpg";
+import kitchen3 from "@/Cafe/Kitchen 3.jpg";
+import selfCooking1 from "@/Cafe/Self cooking - Cold cooking 1.png";
+import selfCooking2 from "@/Cafe/Self cooking - Cold cooking 2.png";
 
 const Cafe = () => {
   const ethicalPractices = [
@@ -74,7 +91,7 @@ const Cafe = () => {
       {/* Hero Section */}
       <ParallaxSection
         className="min-h-screen flex items-center justify-center"
-        image={cafeImage}
+        image={mainPicture}
       >
         {/* Floating Particles */}
         {[...Array(8)].map((_, i) => (
@@ -194,7 +211,36 @@ const Cafe = () => {
         </div>
       </section>
 
-      {/* Photos Section */}
+      {/* Cafe Photos Section */}
+      <section className="py-24 bg-background">
+        <div className="container mx-auto px-6">
+          <ScrollReveal direction="up" className="text-center mb-16">
+            <h2 className="text-5xl font-bold text-foreground mb-6 font-playfair">Cafe Gallery</h2>
+            <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+              A glimpse into our art spaces, kitchen stations, cozy meetups, and self-cooking options.
+            </p>
+          </ScrollReveal>
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {[mainPicture, art1, art2, art3, art4, art5, art6, art7, cozy1, cozy2, kitchen1, kitchen2, kitchen3, selfCooking1, selfCooking2].map(
+              (src, idx) => (
+                <ScrollReveal key={idx} direction="scale" delay={idx * 0.03}>
+                  <div className="overflow-hidden rounded-xl border bg-card shadow-sm">
+                    <img
+                      src={src}
+                      alt={`Cafe image ${idx + 1}`}
+                      className="w-full h-full object-contain"
+                      loading="lazy"
+                    />
+                  </div>
+                </ScrollReveal>
+              )
+            )}
+          </div>
+        </div>
+      </section>
+
+      {/* Photos Section (Hero/Story) */}
       <ParallaxSection className="py-24" image="/src/assets/book-collection.jpg">
         <div className="container mx-auto px-6 text-center">
           <ScrollReveal direction="scale" delay={0.2}>
@@ -210,6 +256,7 @@ const Cafe = () => {
           </ScrollReveal>
         </div>
       </ParallaxSection>
+
 
       {/* Ethical Practices */}
       <section className="py-24 bg-muted/30">
@@ -303,11 +350,10 @@ const Cafe = () => {
         <div className="container mx-auto px-6 text-center">
           <ScrollReveal direction="up">
             <h2 className="text-4xl font-bold text-foreground mb-6 font-playfair">
-              Qurat-Al-Ain Shifa Sultana Foundation
+              Qurat-Al-Ain Bashar Foundation
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-8">
-              We achieve our mission through our Qurat-Al-Ain Shifa Sultana Foundation, creating lasting
-              positive impact in our community and beyond.
+              We achieve our mission through our Qurat-Al-Ain Bashar
             </p>
             <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 px-8 py-4 text-lg">
               Learn More About Our Foundation

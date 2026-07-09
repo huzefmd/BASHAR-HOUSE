@@ -4,9 +4,12 @@ import AnimatedText from "@/components/AnimatedText";
 import { Card, CardContent } from "@/components/ui/card";
 import ParallaxSection from "@/components/ParallaxSection";
 import ScrollReveal from "@/components/ScrollReveal";
-import heroImage from "@/assets/about/about-hero.jpg";
+import heroImage from "@/assets/about/629c0c80-4b25-4f55-8947-79a375cb16ec.jpg";
 import { MapPin, Mail, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { FaLinkedinIn, FaWhatsapp, FaYoutube } from "react-icons/fa6";
+import { FaXTwitter } from "react-icons/fa6";
+
 
 import contactImg1 from "@/assets/contact/wall-1.jpg";
 import contactImg2 from "@/assets/contact/wall-2.jpg";
@@ -15,7 +18,12 @@ import contactImg4 from "@/assets/contact/workstation-1.png";
 import contactImg5 from "@/assets/contact/workstation-2.png";
 import contactImg6 from "@/assets/contact/main-picture.png";
 
-const INSTAGRAM_URL = "";
+const WHATSAPP_URL = "https://wa.me/918147844020";
+const FACEBOOK_URL = "https://www.facebook.com/share/1LeQvmeQbX/";
+const INSTAGRAM_URL = "https://www.instagram.com/bashararthouz?utm_source=qr&igsh=enVyMzZ0Y250aG40";
+const X_URL = "#";
+const YOUTUBE_URL = "#";
+const LINKEDIN_URL = "#";
 
 const Contact = () => {
   const ref = useRef(null);
@@ -106,14 +114,62 @@ const Contact = () => {
             Gallery Showcase
           </h2>
 
-          <div className="flex justify-center mb-10">
+          <div className="flex justify-center mb-10 gap-6 flex-wrap">
+            <a
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 rounded-full border border-gold/30 bg-neutral-800 px-6 py-3 text-gold hover:border-gold/60 hover:bg-neutral-700 transition-colors shadow-sm hover:shadow-md"
+            >
+              <span className="text-sm font-sans tracking-wider">WhatsApp</span>
+            </a>
+
+            <a
+              href={FACEBOOK_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 rounded-full border border-gold/30 bg-neutral-800 px-6 py-3 text-gold hover:border-gold/60 hover:bg-neutral-700 transition-colors shadow-sm hover:shadow-md"
+            >
+              <span className="text-sm font-sans tracking-wider">Facebook</span>
+            </a>
+
             <a
               href={INSTAGRAM_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-gold hover:text-gold-light transition-colors underline"
+              className="inline-flex items-center justify-center gap-2 rounded-full border border-gold/30 bg-neutral-800 px-6 py-3 text-gold hover:border-gold/60 hover:bg-neutral-700 transition-colors shadow-sm hover:shadow-md"
             >
-              Instagram
+              <span className="text-sm font-sans tracking-wider">Instagram</span>
+            </a>
+
+            <a
+              href={X_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 rounded-full border border-gold/30 bg-neutral-800 px-6 py-3 text-gold hover:border-gold/60 hover:bg-neutral-700 transition-colors shadow-sm hover:shadow-md"
+            >
+              <FaXTwitter className="h-4 w-4" />
+              <span className="text-sm font-sans tracking-wider">Twitter</span>
+            </a>
+
+            <a
+              href={YOUTUBE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 rounded-full border border-gold/30 bg-neutral-800 px-6 py-3 text-gold hover:border-gold/60 hover:bg-neutral-700 transition-colors shadow-sm hover:shadow-md"
+            >
+              <FaYoutube className="h-4 w-4" />
+              <span className="text-sm font-sans tracking-wider">YouTube</span>
+            </a>
+
+            <a
+              href={LINKEDIN_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 rounded-full border border-gold/30 bg-neutral-800 px-6 py-3 text-gold hover:border-gold/60 hover:bg-neutral-700 transition-colors shadow-sm hover:shadow-md"
+            >
+              <FaLinkedinIn className="h-4 w-4" />
+              <span className="text-sm font-sans tracking-wider">LinkedIn</span>
             </a>
           </div>
 
@@ -189,7 +245,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h3 className="font-semibold text-xl mb-1">Email</h3>
-                  <p className="text-gray-400">houzofbashar@demo.com</p>
+                  <p className="text-gray-400">bashararthouz@gmail.com</p>
                 </div>
               </div>
             </ScrollReveal>
@@ -201,7 +257,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h3 className="font-semibold text-xl mb-1">Call</h3>
-                  <p className="text-gray-400">8147844020</p>
+                  <p className="text-gray-400">+91 81478 44020</p>
                 </div>
               </div>
             </ScrollReveal>

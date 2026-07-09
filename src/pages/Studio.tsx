@@ -1,13 +1,13 @@
 import { motion } from "framer-motion";
 import { useRef } from "react";
-import { Palette, Music, Camera, PenTool, Mic, icons,Hammer, Landmark, WandSparkles, PencilRuler, Sofa, Brush, } from "lucide-react";
+import { Palette, Music, Camera, PenTool, Mic, icons, Hammer, Landmark, WandSparkles, PencilRuler, Sofa, Brush, } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import AnimatedText from "@/components/AnimatedText";
 import ScrollReveal from "@/components/ScrollReveal";
 import ParallaxSection from "@/components/ParallaxSection";
 import heroImage from "@/assets/studio/studio-main.png";
 import { Description } from "@radix-ui/react-toast";
-import { title } from "process";
+
 
 import ParallaxSlideshow from "@/components/ParallaxSlideshow";
 import bodyImage1 from "@/assets/studio/studio1.jpg"
@@ -27,6 +27,9 @@ import bodyImage14 from "@/assets/studio/studio14.jpg"
 
 
 const Studio = () => {
+
+  const studioExploreHref = "/studio";
+
   const containerRef = useRef(null);
 
   const studioSpaces = [
@@ -149,6 +152,9 @@ const Studio = () => {
             <p className="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto mb-8">
               Where art comes to life — a creative haven for artists across all disciplines.
             </p>
+            <Button size="lg" className="bg-white text-charcoal hover:bg-white/90 px-8 py-4 text-lg">
+              Explore Our Studio
+            </Button>
           </ScrollReveal>
         </div>
       </ParallaxSection>
@@ -192,6 +198,15 @@ const Studio = () => {
 
       {/* Studio Spaces */}
       <section className="py-24 px-6 bg-charcoal">
+        <div className="max-w-7xl mx-auto flex justify-center mb-10">
+          <Button
+            variant="outline"
+            className="border-gold/60 text-gold hover:bg-gold hover:text-charcoal"
+            onClick={() => (window.location.href = "/studio")}
+          >
+            Explore Our Studio
+          </Button>
+        </div>
         <div className="max-w-7xl mx-auto text-center mb-16">
           <AnimatedText
             text="Our Studio Spaces"
