@@ -141,13 +141,7 @@ const Gallery = () => {
       <ParallaxSection className="py-32 px-6" speed={0.3}>
         <div className="max-w-7xl mx-auto mb-10">
           <div className="flex justify-center">
-            <Button
-              variant="outline"
-              className="border-gold/60 text-gold hover:bg-gold hover:text-charcoal"
-              onClick={() => (window.location.href = "/gallery")}
-            >
-              Explore Our Gallery
-            </Button>
+       
           </div>
         </div>
         <div className="max-w-7xl mx-auto">
