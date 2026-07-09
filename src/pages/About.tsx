@@ -5,7 +5,7 @@ import { Card } from "@/components/ui/card";
 import AnimatedText from "@/components/AnimatedText";
 import ScrollReveal from "@/components/ScrollReveal";
 import ParallaxSection from "@/components/ParallaxSection";
-import heroImage from "@/assets/about/629c0c80-4b25-4f55-8947-79a375cb16ec.jpg";
+import heroImage from "@/assets/About/629c0c80-4b25-4f55-8947-79a375cb16ec.jpg";
 import bodyImage1 from "@/assets/About/629c0c80-4b25-4f55-8947-79a375cb16ec.jpg";
 import bodyImage2 from "@/assets/About/758ae825-8184-4f57-bd1e-06432eebfb8f.jpg";
 import bodyImage3 from "@/assets/About/Main picture.jpg";

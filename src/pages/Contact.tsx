@@ -4,7 +4,7 @@ import AnimatedText from "@/components/AnimatedText";
 import { Card, CardContent } from "@/components/ui/card";
 import ParallaxSection from "@/components/ParallaxSection";
 import ScrollReveal from "@/components/ScrollReveal";
-import heroImage from "@/assets/about/629c0c80-4b25-4f55-8947-79a375cb16ec.jpg";
+import heroImage from "@/assets/About/629c0c80-4b25-4f55-8947-79a375cb16ec.jpg";
 import { MapPin, Mail, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { FaLinkedinIn, FaWhatsapp, FaYoutube } from "react-icons/fa6";

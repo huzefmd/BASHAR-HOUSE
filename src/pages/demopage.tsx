@@ -6,7 +6,7 @@ import ParallaxSection from "@/components/ParallaxSection";
 import ScrollReveal from "@/components/ScrollReveal";
 import { MapPin, Mail, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import heroImage from "@/assets/about/about-hero.jpg";
+import heroImage from "@/assets/About/about-hero.jpg";
 
 const Contact = () => {
     const ref = useRef(null);
