@@ -102,13 +102,11 @@ const HeroSection: React.FC<HeroSectionProps> = ({ onMenuClick }) => {
             src={logoImage}
             alt="Bashar Art Houz Logo"
             className="
-              mx-auto
-              w-[220px]
-              sm:w-[320px]
-              md:w-[450px]
-              lg:w-[600px]
-              h-auto
-            "
+                  mx-auto
+                  w-full
+                  max-w-[650px]
+                  h-auto
+                "
           />
         </div>
 
