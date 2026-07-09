@@ -50,11 +50,11 @@ const HeroSection: React.FC<HeroSectionProps> = ({ onMenuClick }) => {
           className="cursor-pointer touch-manipulation"
           aria-label="Open Menu"
         >
-          <AnimatedText
+          {/* <AnimatedText
             text="MENU"
             className="text-base sm:text-lg md:text-xl font-light tracking-[0.25em] text-white hover:text-gold transition-colors duration-300"
             delay={0.2}
-          />
+          /> */}
         </button>
 
         {/* Social Icons */}
