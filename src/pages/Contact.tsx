@@ -110,10 +110,7 @@ const Contact = () => {
       {/* Gallery Grid Section */}
       <section className="py-20 px-6 md:px-20 bg-neutral-900">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl font-bold text-gold mb-6 text-center">
-            Gallery Showcase
-          </h2>
-
+       
           <div className="flex justify-center mb-10 gap-6 flex-wrap">
             <a
               href={WHATSAPP_URL}
@@ -172,6 +169,11 @@ const Contact = () => {
               <span className="text-sm font-sans tracking-wider">LinkedIn</span>
             </a>
           </div>
+
+          <h2 className="text-3xl font-bold text-gold mb-6 text-center">
+            Gallery Showcase
+          </h2>
+
 
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
 

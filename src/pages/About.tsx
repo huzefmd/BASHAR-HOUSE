@@ -405,7 +405,7 @@ const About = () => {
                     every walk of life come together to celebrate the beauty of
                     art, literature, culture, and human connection.
                   </p>
-                  <div className="text-left w-full mt-40 text-xl text-gold">
+                  <div className="text-left w-full mt-28 text-xl text-gold">
                     Whether you come here to paint, write, learn, teach,
                     collaborate, or simply find inspiration, know that you
                     belong.
@@ -413,7 +413,19 @@ const About = () => {
                   <div className="text-left text-gold mt-5 text-2xl ">
                     Welcome to Bashar Art Houz.
                   </div>
-                  <div className="text-center w-full mt-40">
+                  <div className="text-left , text-gold">
+                    — Shifa Sultana
+                  </div>
+                  <div className="text-left  , text-gold">
+                    Founder, Bashar Art Houz
+                  </div>
+
+                  <div className="text-left , text-gold mt-10">
+                    Bashar Art Houz with being an artistic Houz also focuses on the concept of Athleticism and Altruism. An innovative space that harmoniously blends creativity, athleticism, and altruism.
+                    Our Art Café, Art Studio, and Art Gallery serve as a vibrant hub for artists, athletes, and the community, promoting artistic vision, physical well-being, and social good. This unique concept aims to inspire individuals to express themselves artistically while also fostering a healthy lifestyle and a commitment to social causes.
+                    Humanitarian commitment is fulfilled through our Qurat-Al-Ain Bashar foundation an initiative yet again by Shifa Sultana which simply stands on the fundamental principle of “The Art of giving.”
+                  </div>
+                  <div className="text-center w-full mt-28">
                     <span className="text-gold italic inline-block text-2xl">
                       Qurat-Al-Ain Bashar Foundation yet again by Shifa Sultana
                       which simply stands on the fundamental principle of “The
