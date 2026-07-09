@@ -90,15 +90,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({ onMenuClick }) => {
             <FaXTwitter className="text-xl md:text-2xl hover:text-gold transition-colors duration-300" />
           </a>
 
-          <a
-            href="#"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="LinkedIn"
-            className="hidden sm:block p-1"
-          >
-            <FaLinkedinIn className="text-xl md:text-2xl hover:text-gold transition-colors duration-300" />
-          </a>
+       
         </div>
       </div>
 
