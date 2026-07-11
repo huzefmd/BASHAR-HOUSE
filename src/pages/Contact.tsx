@@ -7,7 +7,8 @@ import ScrollReveal from "@/components/ScrollReveal";
 import heroImage from "@/assets/About/629c0c80-4b25-4f55-8947-79a375cb16ec.jpg";
 import { MapPin, Mail, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { FaLinkedinIn, FaWhatsapp, FaYoutube } from "react-icons/fa6";
+import { FaFacebookSquare } from "react-icons/fa";
+import { FaLinkedinIn, FaWhatsapp, FaYoutube, FaInstagram, } from "react-icons/fa6";
 import { FaXTwitter } from "react-icons/fa6";
 
 
@@ -118,6 +119,7 @@ const Contact = () => {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-full border border-gold/30 bg-neutral-800 px-6 py-3 text-gold hover:border-gold/60 hover:bg-neutral-700 transition-colors shadow-sm hover:shadow-md"
             >
+              < FaWhatsapp className="h-4 w-4" />
               <span className="text-sm font-sans tracking-wider">WhatsApp</span>
             </a>
 
@@ -127,6 +129,8 @@ const Contact = () => {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-full border border-gold/30 bg-neutral-800 px-6 py-3 text-gold hover:border-gold/60 hover:bg-neutral-700 transition-colors shadow-sm hover:shadow-md"
             >
+
+              < FaFacebookSquare className="h-4 w-4" />
               <span className="text-sm font-sans tracking-wider">Facebook</span>
             </a>
 
@@ -136,6 +140,7 @@ const Contact = () => {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-full border border-gold/30 bg-neutral-800 px-6 py-3 text-gold hover:border-gold/60 hover:bg-neutral-700 transition-colors shadow-sm hover:shadow-md"
             >
+              < FaInstagram className="h-4 w-4" />
               <span className="text-sm font-sans tracking-wider">Instagram</span>
             </a>
 

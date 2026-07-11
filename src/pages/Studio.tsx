@@ -199,13 +199,13 @@ const Studio = () => {
       {/* Studio Spaces */}
       <section className="py-24 px-6 bg-charcoal">
         <div className="max-w-7xl mx-auto flex justify-center mb-10">
-          <Button
+          {/* <Button
             variant="outline"
             className="border-gold/60 text-gold hover:bg-gold hover:text-charcoal"
             onClick={() => (window.location.href = "/studio")}
           >
             Explore Our Studio
-          </Button>
+          </Button> */}
         </div>
         <div className="max-w-7xl mx-auto text-center mb-16">
           <AnimatedText

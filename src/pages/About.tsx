@@ -143,7 +143,55 @@ const About = () => {
                       or without a background in art is welcome."
                     </span>
                   </p>
+
+                  
                 </ScrollReveal>
+
+
+                <div className="mt-40 pt-10 max-w-7xl mx-auto px-4  ">
+                  <div className="flex flex-col gap-8 max-w-4xl mx-auto ">
+                    {/* Vision Card */}
+                    <div className="bg-white/5 backdrop-blur-sm border border-gold/20 rounded-2xl p-8 text-center hover:border-gold/50 transition-all duration-300 hover:-translate-y-2">
+                      <AnimatedText
+                        text="Our Vision"
+                        className="text-3xl font-serif font-bold text-gold mb-4"
+                        delay={0.3}
+                      />
+                      <p className="text-cream/85 font-light leading-relaxed">
+                        To build a creative community where art, learning, and imagination
+                        empower people to grow, connect, and inspire positive change.
+                      </p>
+                    </div>
+
+                    {/* Mission Card */}
+                    <div className="bg-white/5 backdrop-blur-sm border border-gold/20 rounded-2xl p-8 text-center hover:border-gold/50 transition-all duration-300 hover:-translate-y-2">
+                      <AnimatedText
+                        text="Our Mission"
+                        className="text-3xl font-serif font-bold text-gold mb-4"
+                        delay={0.5}
+                      />
+                      <p className="text-cream/85 font-light leading-relaxed">
+                        To provide an inclusive space where everyone can explore art,
+                        literature, and creativity, learn together, share ideas, and
+                        express themselves without boundaries.
+                      </p>
+                    </div>
+
+                    {/* Belief Card */}
+                    <div className="bg-white/5 backdrop-blur-sm border border-gold/20 rounded-2xl p-8 text-center hover:border-gold/50 transition-all duration-300 hover:-translate-y-2">
+                      <AnimatedText
+                        text="Our Belief"
+                        className="text-3xl font-serif font-bold text-gold mb-4"
+                        delay={0.7}
+                      />
+                      <p className="text-cream/85 font-light leading-relaxed">
+                        We believe creativity belongs to everyone. Through art, learning,
+                        and collaboration, we inspire individuals to express themselves,
+                        connect with others, and create a positive impact.
+                      </p>
+                    </div>
+                  </div>
+                </div>
               </div>
             </motion.div>
           </ScrollReveal>
@@ -227,50 +275,7 @@ const About = () => {
         </div>
       </section>
 
-      <div className="mt-[-60px] max-w-7xl mx-auto px-4">
-        <div className="flex flex-col gap-8 max-w-4xl mx-auto ">
-          {/* Vision Card */}
-          <div className="bg-white/5 backdrop-blur-sm border border-gold/20 rounded-2xl p-8 text-center hover:border-gold/50 transition-all duration-300 hover:-translate-y-2">
-            <AnimatedText
-              text="Our Vision"
-              className="text-3xl font-serif font-bold text-gold mb-4"
-              delay={0.3}
-            />
-            <p className="text-cream/85 font-light leading-relaxed">
-              To build a creative community where art, learning, and imagination
-              empower people to grow, connect, and inspire positive change.
-            </p>
-          </div>
-
-          {/* Mission Card */}
-          <div className="bg-white/5 backdrop-blur-sm border border-gold/20 rounded-2xl p-8 text-center hover:border-gold/50 transition-all duration-300 hover:-translate-y-2">
-            <AnimatedText
-              text="Our Mission"
-              className="text-3xl font-serif font-bold text-gold mb-4"
-              delay={0.5}
-            />
-            <p className="text-cream/85 font-light leading-relaxed">
-              To provide an inclusive space where everyone can explore art,
-              literature, and creativity, learn together, share ideas, and
-              express themselves without boundaries.
-            </p>
-          </div>
-
-          {/* Belief Card */}
-          <div className="bg-white/5 backdrop-blur-sm border border-gold/20 rounded-2xl p-8 text-center hover:border-gold/50 transition-all duration-300 hover:-translate-y-2">
-            <AnimatedText
-              text="Our Belief"
-              className="text-3xl font-serif font-bold text-gold mb-4"
-              delay={0.7}
-            />
-            <p className="text-cream/85 font-light leading-relaxed">
-              We believe creativity belongs to everyone. Through art, learning,
-              and collaboration, we inspire individuals to express themselves,
-              connect with others, and create a positive impact.
-            </p>
-          </div>
-        </div>
-      </div>
+     
       {/* Mission Section */}
       {/* < section className="py-32 px-6 bg-gradient-to-b from-warm-grey/20 to-background" >
         <div className="max-w-6xl mx-auto text-center">
@@ -405,31 +410,31 @@ const About = () => {
                     every walk of life come together to celebrate the beauty of
                     art, literature, culture, and human connection.
                   </p>
-                  <div className="text-left w-full mt-28 text-xl text-gold">
+                  <div className="text-left w-full mt-2 text-xl text-gold">
                     Whether you come here to paint, write, learn, teach,
                     collaborate, or simply find inspiration, know that you
                     belong.
                   </div>
-                  <div className="text-left text-gold mt-5 text-2xl ">
+                  <div className="text-left text-white mt-5 text-2xl ">
                     Welcome to Bashar Art Houz.
                   </div>
-                  <div className="text-left , text-gold">
+                  <div className="text-left text-gold mt-5">
+                    Let us learn together. Create together. Inspire together. And together, make the world a little more beautiful.
+                  </div>
+                  <div className="text-left , text-gold mt-5">
                     — Shifa Sultana
                   </div>
                   <div className="text-left  , text-gold">
                     Founder, Bashar Art Houz
                   </div>
 
-                  <div className="text-left , text-gold mt-10">
+                  <div className="text-left , text-white mt-10">
                     Bashar Art Houz with being an artistic Houz also focuses on the concept of Athleticism and Altruism. An innovative space that harmoniously blends creativity, athleticism, and altruism.
                     Our Art Café, Art Studio, and Art Gallery serve as a vibrant hub for artists, athletes, and the community, promoting artistic vision, physical well-being, and social good. This unique concept aims to inspire individuals to express themselves artistically while also fostering a healthy lifestyle and a commitment to social causes.
-                    Humanitarian commitment is fulfilled through our Qurat-Al-Ain Bashar foundation an initiative yet again by Shifa Sultana which simply stands on the fundamental principle of “The Art of giving.”
                   </div>
-                  <div className="text-center w-full mt-28">
+                  <div className="text-center w-full mt-14">
                     <span className="text-gold italic inline-block text-2xl">
-                      Qurat-Al-Ain Bashar Foundation yet again by Shifa Sultana
-                      which simply stands on the fundamental principle of “The
-                      Art of giving.”
+                        Humanitarian commitment is fulfilled through our Qurat-Al-Ain Bashar foundation an initiative yet again by Shifa Sultana which simply stands on the fundamental principle of “The Art of giving.”
                     </span>
                   </div>
                 </ScrollReveal>
@@ -440,8 +445,8 @@ const About = () => {
       </ParallaxSection>
 
       {/* Book Collection */}
-      <ParallaxSection className="py-32 px-6" speed={0.3}>
-        <div className="max-w-7xl mx-auto">
+      <ParallaxSection className="py-32 px-6 pt-10"  speed={0.3}>
+        <div className="max-w-7xl mx-auto ">
           <div className="grid lg:grid-cols-2 gap-20 items-center">
             <ScrollReveal direction="left">
               <div>
